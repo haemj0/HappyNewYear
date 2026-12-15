@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Новогодняя карта Гороховца</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link rel="icon" href="assets\image-Photoroom.png" type="image/x-icon">
+
+</head>
+
+<body>
+    <header><span class="eyebrow"><b>Зимний путеводитель</b></span>
+        <h1>Новогодняя карта Гороховца</h1>
+        <p>Нажмите на объект, чтобы узнать подробнее</p>
+        <p class="mobile">Листайте карту вправо и влево ↔</p>
+    </header>
+    <main>
+        <div class="viewport" tabindex="0" aria-label="Интерактивная карта, горизонтальная прокрутка">
+            <div class="map" id="map"><img class="base" src="assets/map.png" alt="Новогодняя карта улиц Гороховца">
+                <div id="spots"></div>
+            </div>
+        </div>
+    </main>
+    <footer></footer>
+    <aside id="popup" hidden role="dialog" aria-labelledby="place-title"><button id="close"
+            aria-label="Закрыть">×</button><span id="category"></span>
+        <h2 id="place-title"></h2>
+        <p id="address"></p>
+        <p id="description"></p>
+        <p id="address2" hidden></p>
+        <p id="description2" hidden></p>
+        <p id="address3" hidden></p>
+        <p id="description3" hidden></p>
+        <a id="place-link" target="_blank" rel="noopener noreferrer" hidden>
+    Страница ВКонтакте ↗
+</a>
+    </aside><canvas id="snow" aria-hidden="true"></canvas>
+</body>
+
+</html>
