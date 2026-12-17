@@ -5,10 +5,13 @@ const places = [
     "y": 4.351851851851851,
     "w": 6.5625,
     "h": 6.944444444444444,
-    "title": "Детский культурно-просветительский центр «Бережец»",
-    "address": "ул. Набережная, 44",
+    "title": "Дом Канонникова",
+    "address": "ул. Набережная, 44\n\nДетский культурно-просветительский центр «Бережец»",
     "category": "Культурный объект",
-    "description": "5 января 11:00\nМузейное занятие с мастер-классом по изготовлению рождественской игрушки методом чеканки «Путешествие в мир колоколов» (200 руб/чел)"
+    "description": "5 января 11:00\nМузейное занятие с мастер-классом по изготовлению рождественской игрушки методом чеканки «Путешествие в мир колоколов» (200 руб/чел)",
+    "address2": "\nМузей археологии",
+    "description2": "2.01 – 12.30, 14.30\n3.01 – 12.30, 14.30\n4.01 – 14.00, 16.00\n5.01 - 14.00, 16.00\n6.01 – 14.00, 16.00\n7.01 – 12.30, 14.30\n8.01 – 14.00, 16.00\n9.01 – 14.00, 16.00\n\nСборная экскурсия для индивидуальных туристов (250 руб.+в/б)",
+    "link": "https://vk.ru/muzeum_grh"
   },
   {
     "id": 2,
@@ -19,7 +22,8 @@ const places = [
     "title": "Современный культурный центр им. П.П. Булыгина",
     "address": "ул. Советская, 16",
     "category": "Культурный объект",
-    "description": "26 декабря 14:00\nПраздничная программа «Новый год отметим вместе – танцем, юмором и песней»\n\n4 января 11:00\nВремя интересных историй «Гороховецкая элегия»\n\n4 января 13:00\nИгра-викторина «В гостях у Снегурочки»"
+    "description": "26 декабря 14:00\nПраздничная программа «Новый год отметим вместе – танцем, юмором и песней»\n\n4 января 11:00\nВремя интересных историй «Гороховецкая элегия»\n\n4 января 13:00\nИгра-викторина «В гостях у Снегурочки»",
+    "link": "https://vk.ru/club163916798 "
   },
   {
     "id": 3,
@@ -30,18 +34,20 @@ const places = [
     "title": "Центр развития туризма и культурных инициатив",
     "address": "ул. Ленина, 16",
     "category": "Культурный объект",
-    "description": "2 января 14:00\n3-9 января 11:00\nСборная пешеходная экскурсия «Золотое узорочье. Зима» (700 руб/чел)\n\n3-9 января 14:00\nАнимационная программа «Надевай-ка валенки и больши, и маленьки!» (1100 руб/чел)"
+    "description": "2 января 14:00\n3-9 января 11:00\nСборная пешеходная экскурсия «Золотое узорочье. Зима» (700 руб/чел)\n\n3-9 января 14:00\nАнимационная программа «Надевай-ка валенки и больши, и маленьки!» (1100 руб/чел)",
+    "link": "https://vk.ru/33gorokhovets "
   },
   {
     "id": 4,
-    "x": 28.072916666666668,
-    "y": 31.759259259259256,
+    "x": 26.072916666666668,
+    "y": 29.759259259259256,
     "w": 6.822916666666667,
     "h": 6.666666666666666,
     "title": "Выставочный зал",
     "address": "ул. Ленина, 17",
     "category": "Культурный объект",
-    "description": "3 января 11:00\n8 января 11:00\nКураторская экскурсия по выставке из частной коллекции Александра Михайлова с мастер-классом по росписи «Деревянные игрушки: птицы, рыбы и зверюшки»\n\n9 января 11:00\nСемейный день в музее «От истории каменных палат до деревянной игрушки» (450 руб взрослый+ребенок)\n\n10 января 11:00\nАвторская экскурсия по выставке «Когда палаты были большими. Архитектура Гороховца конца XVII – начала XVIII вв) (250 руб + в/б)"
+    "description": "3 января 11:00\n8 января 11:00\nКураторская экскурсия по выставке из частной коллекции Александра Михайлова с мастер-классом по росписи «Деревянные игрушки: птицы, рыбы и зверюшки»\n\n9 января 11:00\nСемейный день в музее «От истории каменных палат до деревянной игрушки» (450 руб взрослый+ребенок)\n\n10 января 11:00\nАвторская экскурсия по выставке «Когда палаты были большими. Архитектура Гороховца конца XVII – начала XVIII вв) (250 руб + в/б)",
+    "link": "https://vk.ru/muzeum_grh"
   },
   {
     "id": 5,
@@ -52,7 +58,8 @@ const places = [
     "title": "Городской центр культуры и досуга",
     "address": "ул. Ленина, 48",
     "category": "Культурный объект",
-    "description": "25 декабря 18:00\nМолодёжный новогодний вечер «Васильев вечер»\n\n30 декабря 17:00\nТеатрализованное представление «Операция «Новый год» или Чудеса по обе стороны сказки» (250 руб/чел)\n\n6 января 11:00\nФольклорная программа «Рождество идёт, радость к нам несёт»\n\n7 января 12:00\nТеатрализованное музыкальное представление «Рождество»"
+    "description": "25 декабря 18:00\nМолодёжный новогодний вечер «Васильев вечер»\n\n30 декабря 17:00\nТеатрализованное представление «Операция «Новый год» или Чудеса по обе стороны сказки» (250 руб/чел)\n\n6 января 11:00\nФольклорная программа «Рождество идёт, радость к нам несёт»\n\n7 января 12:00\nТеатрализованное музыкальное представление «Рождество»",
+    "link": "https://vk.ru/raketagoroh "
   },
   {
     "id": 6,
@@ -74,12 +81,13 @@ const places = [
     "h": 5.925925925925926,
     "title": "Физкультурно-оздоровительный комплекс имени В.Ф. Жукова",
     "address": "ул. Б.Бесединых 26",
-    "category": "Культурный объект",
+    "category": "Спортивный объект",
     "description": "3 января 10:00\nНовогодний турнир по настольному теннису\n\n4 января 10:00\n9 января 10:00\nЧемпионат Гороховецкого муниципального округа по футзалу среди мужских команд\n\n5 января 10:00\nНовогодний турнир по баскетболу\n\n5 января 10:30\nНовогодний турнир по ОФП среди самбистов\n\n6 января 10:00\n10 января 10:00\nXI Первенство Гороховецкого муниципального округа по футзалу среди детских команд\n\n8 января 10:00\nНовогодний турнир по волейболу\n\n9 января 10:00\nЧемпионат Гороховецкого муниципального округа по футзалу среди мужских команд",
     "address2": "ул. Комсомольская, стадион",
     "description2": "6 января 10:00\n«Рождественская гонка» - массовые старты по лыжным гонкам",
     "address3": "ул. Сиреневая, 1, ДСК «Огонёк»",
-    "description3": "9 января 12:00\nРождественский турнир по тяжёлой атлетике среди юношей"
+    "description3": "9 января 12:00\nРождественский турнир по тяжёлой атлетике среди юношей",
+    "link": "https://vk.ru/fokgrh"
   },
   {
     "id": 8,
@@ -89,8 +97,9 @@ const places = [
     "h": 6.666666666666666,
     "title": "Дом народного творчества и ремёсел",
     "address": "ул. Московская, 43",
-    "category": "Культурный объект",
-    "description": "3 января 10:00, 11:00, 13:00, 14:00\n4 января 10:30\n5 января 10:30\n6 января 10:30, 13:00, 15:00\n7 января 13:00, 14:00\nЭкскурсия по дому Шорина для сборных групп (200 руб/чел)\n\n4 января 13:00\n5 января 13:00\nИнтерактивная программа «Новый год в гороховом царстве» для сборных групп (200 руб/чел)"
+    "category": "Спортивный объект",
+    "description": "3 января 10:00, 11:00, 13:00, 14:00\n4 января 10:30\n5 января 10:30\n6 января 10:30, 13:00, 15:00\n7 января 13:00, 14:00\nЭкскурсия по дому Шорина для сборных групп (200 руб/чел)\n\n4 января 13:00\n5 января 13:00\nИнтерактивная программа «Новый год в гороховом царстве» для сборных групп (200 руб/чел)",
+    "link": "https://vk.ru/mdntr33 "
   },
   {
     "id": 9,
@@ -101,7 +110,8 @@ const places = [
     "title": "Интерактивный музей-мастерская «Гороховецкие умельцы»",
     "address": "ул. Садовая, 1",
     "category": "Культурный объект",
-    "description": "3 января 10:00\n6 января 10:00\nМастер-класс по декупажу и росписи «Новогодний АРТ»\n\n3 января 16:00\n6 января 16:00\nМастер-класс по декупажу и росписи «Новогодний АРТ» (350 руб/чел)\n\n4 января 10:00, 16:00\n5 января 10:00\n9 января 10:00, 16:00\nИммерсивный квест «Тайны старого дома» (450 руб/чел)\n\n7 января 14:00\nТематический экскурс в экспозиции «История Нового года»\n\n8 января 14:00\nМастер-класс «Новогодний оберег»"
+    "description": "3 января 10:00\n6 января 10:00\nМастер-класс по декупажу и росписи «Новогодний АРТ»\n\n3 января 16:00\n6 января 16:00\nМастер-класс по декупажу и росписи «Новогодний АРТ» (350 руб/чел)\n\n4 января 10:00, 16:00\n5 января 10:00\n9 января 10:00, 16:00\nИммерсивный квест «Тайны старого дома» (450 руб/чел)\n\n7 января 14:00\nТематический экскурс в экспозиции «История Нового года»\n\n8 января 14:00\nМастер-класс «Новогодний оберег»",
+    "link": "https://vk.ru/remeslennajasloboda "
   },
   {
     "id": 10,
@@ -112,7 +122,8 @@ const places = [
     "title": "Культурно-досуговый центр «Радуга»",
     "address": "ул. Парковая, 60 ",
     "category": "Культурный объект",
-    "description": "25 декабря 17:00\nДетское новогоднее представление «В поисках нового года» (150 руб/чел)\n\n28 декабря 17:00\nИнтерактивная программа «Новогодний серпантин» (150 руб/чел)\n\n8 января 11:00\nМастер-класс по изготовлению рождественского ангелочка\n\n8 января 12:00\nМультпоказ «В гостях у сказки»\n\n13 января 16:30\nИнтерактивная фольклорная программа «Колядки»"
+    "description": "25 декабря 17:00\nДетское новогоднее представление «В поисках нового года» (150 руб/чел)\n\n28 декабря 17:00\nИнтерактивная программа «Новогодний серпантин» (150 руб/чел)\n\n8 января 11:00\nМастер-класс по изготовлению рождественского ангелочка\n\n8 января 12:00\nМультпоказ «В гостях у сказки»\n\n13 января 16:30\nИнтерактивная фольклорная программа «Колядки»",
+    "link": "https://vk.ru/kdcraduga "
   },
   {
     "id": 11,
@@ -183,7 +194,7 @@ const places = [
     "category": "Где поесть",
     "description": "Режим работы:\nВс-чт: 10:00-21:00\nПт-сб: 10:00-22:00",
     "link": "https://vk.ru/tasteeworkshop"
-},
+  },
   {
     "id": 17,
     "x": 29.895833333333336,
@@ -207,7 +218,7 @@ const places = [
     "description": "1 января 01:00\nНовогодняя ночь «Гороховец. Семья. Встречаем вместе»",
     "address2": "Сквер им. Патоличева",
     "description2": "5 января 11:00\nЗимние развлечения «Снежный марафон»\n\n9 января 11:00\nТеатрализованное представление «Похищение Дедушки Мороза»"
-},
+  },
   {
     "id": 19,
     "x": 62.1875,
@@ -251,46 +262,946 @@ const places = [
     "address": "ул. Мелиораторов (детская площадка)",
     "category": "Праздничная локация",
     "description": "5 января 11:00\nИгровая программа «Мороз потехам не помеха»"
+  },
+  {
+    "id": 23,
+    "x": 10.677083333333334,
+    "y": 22.77777777777778,
+    "w": 4.010416666666667,
+    "h": 7.12962962962963,
+    "title": "Кафе «Чайхана у Клязьмы»",
+    "address": "ул. Ленина, 10",
+    "category": "Где поесть",
+    "description": "пн-вс: 08:00-20:00",
+    "link": "https://chajhana-u-kljazmy-ulitsa-lenina.clients.site/"
+  },
+  {
+    "id": 24,
+    "x": 60.052083333333336,
+    "y": 44.629629629629626,
+    "w": 4.010416666666667,
+    "h": 7.12962962962963,
+    "title": "Кафе «М7»",
+    "address": "ул. Московская, 21",
+    "category": "Где поесть",
+    "description": "пн-вс: круглосуточно",
+    "link": "http://motel-m7.ru"
+  },
+  {
+    "id": 25,
+    "x": 4.479166666666667,
+    "y": 63.24074074074074,
+    "w": 4.010416666666667,
+    "h": 7.12962962962963,
+    "title": "Кафе «Султан»",
+    "address": "ул. Горького, 32а",
+    "category": "Где поесть",
+    "description": "вт-вс: 12:00-22:00"
+  },
+  {
+    "id": 26,
+    "x": 15.260416666666666,
+    "y": 26.296296296296298,
+    "w": 2.34375,
+    "h": 5.925925925925926,
+    "title": "Сувенирная лавка",
+    "address": "ул. Ленина, 10",
+    "category": "Сувениры",
+    "description": "Сувениры ручной работы\n\nГрафик работы:\n2.01, 3.01, 4.01, 5.01 - 10.00-17.00\n6.01, 7.01 - 10.00-16.00\n8.01, 9.01, 10.01 - 10.00-17.00",
+    "link": "https://vk.ru/33gorokhovets"
+  },
+  {
+    "id": 27,
+    "x": 31.458333333333332,
+    "y": 36.75925925925926,
+    "w": 2.34375,
+    "h": 5.555555555555555,
+    "title": "Сувенирная лавка",
+    "address": "ул. Ленина, 29",
+    "category": "Сувениры",
+    "description": "Магазин подарков и сувениров\n\nпн-вс: 11:00-16:00",
+    
+  },
+  {
+    "id": 28,
+    "x": 37.760416666666664,
+    "y": 45.092592592592595,
+    "w": 2.3958333333333335,
+    "h": 6.111111111111111,
+    "title": "Гороховецкие сувениры",
+    "address": "ул. Б.Бесединых, 1",
+    "category": "Сувениры",
+    "description": "пн-сб: 08:00 – 18:30\nвс: 09:00-18:30\n\n+7 (49238) 2-35-57"
+  },
+  {
+    "id": 29,
+    "x": 13.125,
+    "y": 42.870370370370374,
+    "w": 6.197916666666667,
+    "h": 6.944444444444445,
+    "title": "Музей купеческого быта «Дом Сапожникова»",
+    "address": "ул. Нагорная, 4",
+    "category": "Культурный объект",
+    "description": "2.01 - 11.00, 13.00, 15.00\n3.01 – 11.00, 13.00\n4.01 – 11.00, 13.00, 15.00\n5.01 – 11.00, 15.00\n6.01 – 11.30 13.00, 15.00\n7.01 – 11.00, 13.00\n8.01 – 11.00, 13.00, 15.00\n9.01 – 11.00, 13.00, 15.00\n\nСборная экскурсия для индивидуальных туристов (250 руб.+в/б)",
+    "link": "https://vk.ru/muzeum_grh"
+  },
+  {
+    "id": 30,
+    "x": 34.010416666666664,
+    "y": 35.833333333333336,
+    "w": 6.302083333333333,
+    "h": 7.314814814814815,
+    "title": "Музей технической мысли «Марфа посадница»",
+    "address": "ул. Ленина, 83",
+    "category": "Культурный объект",
+    "description": "2.01 – 14.00, 16.00\n3.01 – 14.00, 16.00\n4.01 – 12.30, 14.30\n5.01 - 12.30\n6.01 – 12.30, 14.30\n7.01 – 14.00, 16.00\n8.01 – 12.30, 14.30\n9.01 – 12.30, 14.30\n\nСборная экскурсия для индивидуальных туристов (250 руб.+в/б)",
+    "link": "https://vk.ru/muzeum_grh"
+  },
+  {
+    "id": 31,
+    "x": 15.104166666666666,
+    "y": 63.425925925925924,
+    "w": 9.375,
+    "h": 9.722222222222221,
+    "title": "Городской парк",
+    "address": "",
+    "category": "Отдых",
+    "description": "Прогулки на свежем воздухе, лыжня"
   }
 ];
-const spots=document.querySelector('#spots'), popup=document.querySelector('#popup'), viewport=document.querySelector('.viewport');
-let active=null;
-function position(){if(!active||popup.hidden)return;const r=active.getBoundingClientRect(),w=popup.offsetWidth,h=popup.offsetHeight; if(r.right<0||r.left>innerWidth||r.bottom<0||r.top>innerHeight){closePopup(false);return;} let x=r.right+12;if(x+w>innerWidth-12)x=r.left-w-12;if(x<12)x=Math.max(12,Math.min(innerWidth-w-12,r.left+r.width/2-w/2));let y=r.top+(r.height-h)/2;if(x<r.right&&x+w>r.left)y=r.bottom+8+h<innerHeight?r.bottom+8:r.top-h-8;popup.style.left=Math.max(12,Math.min(innerWidth-w-12,x))+'px';popup.style.top=Math.max(12,Math.min(innerHeight-h-12,y))+'px';}
-function closePopup(focus=false){if(active){active.classList.remove('active');active.setAttribute('aria-expanded','false');if(focus)active.focus({preventScroll:true});}active=null;popup.hidden=true;}
-for(const p of places){const b=document.createElement('button');b.className='spot';b.style.cssText=`left:${p.x}%;top:${p.y}%;width:${p.w}%;height:${p.h}%`;b.setAttribute('aria-label',p.title);b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','popup');const img=document.createElement('img');img.src=`assets/spot-${p.id}.png`;img.alt='';b.append(img);spots.append(b);b.addEventListener('click',()=>{if(active===b){closePopup();return;}closePopup();active=b;b.classList.add('active');b.setAttribute('aria-expanded','true');for(const [id,value] of [['category',p.category],['place-title',p.title],['address',p.address],['description',p.description]])document.getElementById(id).textContent=value;const link = document.getElementById('place-link');
-link.hidden = !p.link;
-link.href = p.link || "";
 
-const address2 = document.getElementById('address2');
-const description2 = document.getElementById('description2');
+const spots = document.querySelector('#spots'),
+      popup = document.querySelector('#popup'),
+      viewport = document.querySelector('.viewport');
 
-if (address2) {
-    address2.textContent = p.address2 || "";
-    address2.hidden = !p.address2;
+let active = null;
+
+function position() {
+  if (!active || popup.hidden) return;
+
+  const r = active.getBoundingClientRect(),
+        w = popup.offsetWidth,
+        h = popup.offsetHeight;
+
+  if (
+    r.right < 0 ||
+    r.left > innerWidth ||
+    r.bottom < 0 ||
+    r.top > innerHeight
+  ) {
+    closePopup(false);
+    return;
+  }
+
+  let x = r.right + 12;
+
+  if (x + w > innerWidth - 12) {
+    x = r.left - w - 12;
+  }
+
+  if (x < 12) {
+    x = Math.max(
+      12,
+      Math.min(
+        innerWidth - w - 12,
+        r.left + r.width / 2 - w / 2
+      )
+    );
+  }
+
+  let y = r.top + (r.height - h) / 2;
+
+  if (x < r.right && x + w > r.left) {
+    y = r.bottom + 8 + h < innerHeight
+      ? r.bottom + 8
+      : r.top - h - 8;
+  }
+
+  popup.style.left =
+    Math.max(
+      12,
+      Math.min(innerWidth - w - 12, x)
+    ) + 'px';
+
+  popup.style.top =
+    Math.max(
+      12,
+      Math.min(innerHeight - h - 12, y)
+    ) + 'px';
 }
 
-if (description2) {
-    description2.textContent = p.description2 || "";
-    description2.hidden = !p.description2;
-}
-const address3 = document.getElementById('address3');
-const description3 = document.getElementById('description3');
+function closePopup(focus = false) {
+  if (active) {
+    active.classList.remove('active');
+    active.setAttribute('aria-expanded', 'false');
 
-if (address3) {
-    address3.textContent = p.address3 || "";
-    address3.hidden = !p.address3;
+    if (focus) {
+      active.focus({
+        preventScroll: true
+      });
+    }
+  }
+
+  active = null;
+  popup.hidden = true;
 }
 
-if (description3) {
-    description3.textContent = p.description3 || "";
-    description3.hidden = !p.description3;
+
+/* ПОДЧЕРКИВАНИЕ ДАТ */
+
+const datePattern =
+  /^(?:\d{1,2}(?:\s*[-–]\s*\d{1,2})?\s*(?:января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря).*|\d{1,2}\.\d{2}(?:\s*,\s*\d{1,2}\.\d{2})*(?:\s*[-–]\s*.*)?)$/gim;
+
+function setDescriptionWithUnderlinedDates(element, text = '') {
+  element.replaceChildren();
+
+  let lastIndex = 0;
+
+  for (const match of text.matchAll(datePattern)) {
+
+    element.append(
+      document.createTextNode(
+        text.slice(lastIndex, match.index)
+      )
+    );
+
+    const dateTime = document.createElement('span');
+
+    dateTime.textContent = match[0];
+
+    dateTime.style.textDecoration = 'underline';
+    dateTime.style.fontStyle = 'italic';
+
+    element.append(dateTime);
+
+    lastIndex = match.index + match[0].length;
+  }
+
+  element.append(
+    document.createTextNode(
+      text.slice(lastIndex)
+    )
+  );
 }
-popup.hidden = false;
-position();
-});
+
+
+/* СОЗДАНИЕ ТОЧЕК */
+
+for (const p of places) {
+
+  const b =
+    document.createElement('button');
+
+  b.className = 'spot';
+
+  b.style.cssText =
+    `left:${p.x}%;top:${p.y}%;width:${p.w}%;height:${p.h}%`;
+
+  b.setAttribute(
+    'aria-label',
+    p.title
+  );
+
+  b.setAttribute(
+    'aria-expanded',
+    'false'
+  );
+
+  b.setAttribute(
+    'aria-controls',
+    'popup'
+  );
+
+  const img =
+    document.createElement('img');
+
+  img.src =
+    `assets/spot-${p.id}.png`;
+
+  img.alt = '';
+
+  b.append(img);
+
+  spots.append(b);
+
+
+  b.addEventListener(
+    'click',
+    () => {
+
+      if (active === b) {
+        closePopup();
+        return;
+      }
+
+      closePopup();
+
+      active = b;
+
+      b.classList.add('active');
+
+      b.setAttribute(
+        'aria-expanded',
+        'true'
+      );
+
+
+      /* ОСНОВНАЯ ИНФОРМАЦИЯ */
+
+      for (
+        const [id, value]
+        of [
+          ['category', p.category],
+          ['place-title', p.title],
+          ['address', p.address]
+        ]
+      ) {
+        document.getElementById(id).textContent =
+          value;
+      }
+
+
+      /* ОПИСАНИЕ С ПОДЧЕРКНУТЫМИ ДАТАМИ */
+
+      setDescriptionWithUnderlinedDates(
+        document.getElementById('description'),
+        p.description || ''
+      );
+
+
+      /* ССЫЛКА */
+
+      const link =
+        document.getElementById('place-link');
+
+      link.hidden =
+        !p.link;
+
+      link.href =
+        p.link || "";
+
+
+      /* ВТОРОЙ АДРЕС */
+
+      const address2 =
+        document.getElementById('address2');
+
+      const description2 =
+        document.getElementById('description2');
+
+      if (address2) {
+
+        address2.textContent =
+          p.address2 || "";
+
+        address2.hidden =
+          !p.address2;
+      }
+
+
+      if (description2) {
+
+        setDescriptionWithUnderlinedDates(
+          description2,
+          p.description2 || ""
+        );
+
+        description2.hidden =
+          !p.description2;
+      }
+
+
+      /* ТРЕТИЙ АДРЕС */
+
+      const address3 =
+        document.getElementById('address3');
+
+      const description3 =
+        document.getElementById('description3');
+
+      if (address3) {
+
+        address3.textContent =
+          p.address3 || "";
+
+        address3.hidden =
+          !p.address3;
+      }
+
+
+      if (description3) {
+
+        setDescriptionWithUnderlinedDates(
+          description3,
+          p.description3 || ""
+        );
+
+        description3.hidden =
+          !p.description3;
+      }
+
+
+      popup.hidden = false;
+
+      position();
+    }
+  );
 }
-document.querySelector('#close').addEventListener('click',()=>closePopup(true));document.addEventListener('click',e=>{if(!e.target.closest('.spot,#popup'))closePopup();});document.addEventListener('keydown',e=>{if(e.key==='Escape')closePopup(true);});viewport.addEventListener('scroll',position,{passive:true});window.addEventListener('scroll',position,{passive:true});window.addEventListener('resize',position);
-// Snow: canvas overlay, never intercepts touches or clicks.
-const canvas=document.querySelector('#snow'),ctx=canvas.getContext('2d'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let flakes=[],width,height,last=0;
-function resize(){width=innerWidth;height=innerHeight;const d=Math.min(devicePixelRatio||1,2);canvas.width=width*d;canvas.height=height*d;ctx.setTransform(d,0,0,d,0,0);flakes=Array.from({length:Math.min(250,Math.round(width/10))},()=>({x:Math.random()*width,y:Math.random()*height,r:Math.random()*3+1.2,s:Math.random()*35+15,a:Math.random()*.55+.25,phase:Math.random()*6.28}));}resize();window.addEventListener('resize',resize);
-function frame(t){const dt=Math.min((t-(last||t))/1000,.05);last=t;ctx.clearRect(0,0,width,height);if(!reduced.matches){for(const f of flakes){f.y+=f.s*dt;f.x+=Math.sin(t/1600+f.phase)*12*dt;if(f.y>height+5){f.y=-5;f.x=Math.random()*width;}if(f.x>width+5)f.x=-5;if(f.x<-5)f.x=width+5;ctx.fillStyle=`rgba(255,255,255,${f.a})`;ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();}}requestAnimationFrame(frame);}requestAnimationFrame(frame);
+
+
+/* ЗАКРЫТИЕ ПОПАПА */
+
+document
+  .querySelector('#close')
+  .addEventListener(
+    'click',
+    () => closePopup(true)
+  );
+
+document.addEventListener(
+  'click',
+  e => {
+
+    if (
+      !e.target.closest(
+        '.spot,#popup'
+      )
+    ) {
+      closePopup();
+    }
+  }
+);
+
+document.addEventListener(
+  'keydown',
+  e => {
+
+    if (
+      e.key === 'Escape'
+    ) {
+      closePopup(true);
+    }
+  }
+);
+
+viewport.addEventListener(
+  'scroll',
+  position,
+  {
+    passive: true
+  }
+);
+
+window.addEventListener(
+  'scroll',
+  position,
+  {
+    passive: true
+  }
+);
+
+window.addEventListener(
+  'resize',
+  position
+);
+
+
+/* СНЕГ */
+
+const canvas =
+  document.querySelector('#snow');
+
+const ctx =
+  canvas.getContext('2d');
+
+const reduced =
+  matchMedia(
+    '(prefers-reduced-motion: reduce)'
+  );
+
+let flakes = [],
+    width,
+    height,
+    last = 0;
+
+
+function resize() {
+
+  width =
+    innerWidth;
+
+  height =
+    innerHeight;
+
+  const d =
+    Math.min(
+      devicePixelRatio || 1,
+      2
+    );
+
+  canvas.width =
+    width * d;
+
+  canvas.height =
+    height * d;
+
+  ctx.setTransform(
+    d,
+    0,
+    0,
+    d,
+    0,
+    0
+  );
+
+  flakes =
+    Array.from(
+      {
+        length:
+          Math.min(
+            250,
+            Math.round(
+              width / 10
+            )
+          )
+      },
+      () => ({
+        x:
+          Math.random() *
+          width,
+
+        y:
+          Math.random() *
+          height,
+
+        r:
+          Math.random() *
+          3 + 1.2,
+
+        s:
+          Math.random() *
+          35 + 15,
+
+        a:
+          Math.random() *
+          .55 + .25,
+
+        phase:
+          Math.random() *
+          6.28
+      })
+    );
+}
+
+resize();
+
+window.addEventListener(
+  'resize',
+  resize
+);
+
+
+function frame(t) {
+
+  const dt =
+    Math.min(
+      (
+        t -
+        (last || t)
+      ) / 1000,
+      .05
+    );
+
+  last = t;
+
+  ctx.clearRect(
+    0,
+    0,
+    width,
+    height
+  );
+
+  if (!reduced.matches) {
+
+    for (
+      const f
+      of flakes
+    ) {
+
+      f.y +=
+        f.s * dt;
+
+      f.x +=
+        Math.sin(
+          t / 1600 +
+          f.phase
+        ) *
+        12 *
+        dt;
+
+
+      if (
+        f.y >
+        height + 5
+      ) {
+
+        f.y = -5;
+
+        f.x =
+          Math.random() *
+          width;
+      }
+
+
+      if (
+        f.x >
+        width + 5
+      ) {
+        f.x = -5;
+      }
+
+
+      if (
+        f.x <
+        -5
+      ) {
+        f.x =
+          width + 5;
+      }
+
+
+      ctx.fillStyle =
+        `rgba(255,255,255,${f.a})`;
+
+      ctx.beginPath();
+
+      ctx.arc(
+        f.x,
+        f.y,
+        f.r,
+        0,
+        Math.PI * 2
+      );
+
+      ctx.fill();
+    }
+  }
+
+  requestAnimationFrame(
+    frame
+  );
+}
+
+requestAnimationFrame(
+  frame
+);
+
+/* ФОНОВАЯ МУЗЫКА */
+
+const backgroundMusic = document.getElementById('background-music');
+
+backgroundMusic.volume = 0.25;
+
+function startBackgroundMusic() {
+  backgroundMusic.play().catch(() => {});
+
+  document.removeEventListener('pointerdown', startBackgroundMusic);
+  document.removeEventListener('keydown', startBackgroundMusic);
+}
+
+document.addEventListener('pointerdown', startBackgroundMusic);
+document.addEventListener('keydown', startBackgroundMusic);
+
+/* ИНТЕРАКТИВНАЯ ГИРЛЯНДА С КОЛОКОЛЬЧИКАМИ */
+
+const ornaments = document.querySelectorAll('.ornament');
+
+let ornamentAudioContext = null;
+let ornamentAudioUnlocked = false;
+
+const ornamentLastPlayed = new WeakMap();
+
+
+function getOrnamentAudioContext() {
+
+    if (!ornamentAudioContext) {
+
+        const AudioCtx =
+            window.AudioContext ||
+            window.webkitAudioContext;
+
+        if (!AudioCtx) return null;
+
+        ornamentAudioContext =
+            new AudioCtx();
+    }
+
+    return ornamentAudioContext;
+}
+
+
+async function unlockOrnamentAudio() {
+
+    const audio =
+        getOrnamentAudioContext();
+
+    if (!audio) return;
+
+    try {
+
+        if (audio.state === 'suspended') {
+            await audio.resume();
+        }
+
+        ornamentAudioUnlocked =
+            audio.state === 'running';
+
+    } catch (_) {
+
+        ornamentAudioUnlocked =
+            false;
+    }
+}
+
+
+/* ЗВУК КОЛОКОЛЬЧИКА */
+
+function playOrnamentBell(ornament) {
+
+    const audio =
+        getOrnamentAudioContext();
+
+    if (
+        !audio ||
+        !ornamentAudioUnlocked ||
+        audio.state !== 'running'
+    ) {
+        return;
+    }
+
+
+    const nowMs =
+        performance.now();
+
+    const last =
+        ornamentLastPlayed.get(ornament) || 0;
+
+
+    /* Чтобы звук не запускался слишком часто */
+
+    if (nowMs - last < 180) {
+        return;
+    }
+
+    ornamentLastPlayed.set(
+        ornament,
+        nowMs
+    );
+
+
+    const tone =
+        Number(
+            ornament.dataset.tone
+        ) || 880;
+
+    const now =
+        audio.currentTime;
+
+
+    const master =
+        audio.createGain();
+
+    master.gain.setValueAtTime(
+        0.0001,
+        now
+    );
+
+    master.gain.exponentialRampToValueAtTime(
+        0.045,
+        now + 0.012
+    );
+
+    master.gain.exponentialRampToValueAtTime(
+        0.0001,
+        now + 0.72
+    );
+
+    master.connect(
+        audio.destination
+    );
+
+
+    const partials = [
+
+        {
+            ratio: 1,
+            gain: 0.65,
+            type: 'sine'
+        },
+
+        {
+            ratio: 2.01,
+            gain: 0.22,
+            type: 'sine'
+        },
+
+        {
+            ratio: 3.92,
+            gain: 0.10,
+            type: 'triangle'
+        }
+
+    ];
+
+
+    partials.forEach(
+        ({
+            ratio,
+            gain,
+            type
+        }) => {
+
+            const osc =
+                audio.createOscillator();
+
+            const g =
+                audio.createGain();
+
+
+            osc.type =
+                type;
+
+            osc.frequency.setValueAtTime(
+                tone * ratio,
+                now
+            );
+
+
+            g.gain.setValueAtTime(
+                gain,
+                now
+            );
+
+            g.gain.exponentialRampToValueAtTime(
+                0.0001,
+                now + 0.62
+            );
+
+
+            osc.connect(g);
+
+            g.connect(master);
+
+
+            osc.start(now);
+
+            osc.stop(
+                now + 0.72
+            );
+        }
+    );
+}
+
+
+/* ЗАПУСК ПОКАЧИВАНИЯ */
+
+function animateOrnament(ornament) {
+
+    ornament.classList.remove(
+        'is-ringing'
+    );
+
+    void ornament.offsetWidth;
+
+    ornament.classList.add(
+        'is-ringing'
+    );
+
+
+    window.setTimeout(
+        () => {
+            ornament.classList.remove(
+                'is-ringing'
+            );
+        },
+        1600
+    );
+}
+
+
+/* НАВЕДЕНИЕ / ТАП */
+
+ornaments.forEach(
+    ornament => {
+
+        ornament.addEventListener(
+            'pointerenter',
+            () => {
+
+                animateOrnament(
+                    ornament
+                );
+
+                playOrnamentBell(
+                    ornament
+                );
+            }
+        );
+
+
+        ornament.addEventListener(
+            'focus',
+            () => {
+
+                animateOrnament(
+                    ornament
+                );
+
+                playOrnamentBell(
+                    ornament
+                );
+            }
+        );
+
+
+        ornament.addEventListener(
+            'pointerdown',
+            async () => {
+
+                await unlockOrnamentAudio();
+
+                animateOrnament(
+                    ornament
+                );
+
+                playOrnamentBell(
+                    ornament
+                );
+            }
+        );
+    }
+);
+
+
+/*
+Браузер разрешает звук после первого взаимодействия с сайтом.
+После первого клика наведение на шарики уже будет звучать.
+*/
+
+document.addEventListener(
+    'pointerdown',
+    unlockOrnamentAudio,
+    {
+        once: true,
+        capture: true
+    }
+);
+
+document.addEventListener(
+    'keydown',
+    unlockOrnamentAudio,
+    {
+        once: true,
+        capture: true
+    }
+);
