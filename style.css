@@ -19,7 +19,7 @@ header {
 h1 {
     font-family: Montserrat, Arial, sans-serif;
     font-weight: 600;
-    font-size: clamp(26px, 4vw, 48px);
+    font-size: clamp(20px, 4vw, 48px);
     margin: 8px 0
 }
 
@@ -221,7 +221,7 @@ header {
 }
 
 h1 {
-    font-size: clamp(23px, 3vw, 39px);
+    font-size: clamp(20px, 2vw, 35px);
     line-height: 1.15;
     margin: 6px 0
 }
@@ -464,5 +464,348 @@ button {
         max-height: calc(100dvh - 24px);
         overflow-y: auto;
         touch-action: pan-y;
+    }
+}
+
+/* НОВОГОДНЯЯ ГИРЛЯНДА */
+
+.ornament-garland {
+    position: absolute;
+    top: 4px;
+    height: 66px;
+    z-index: 45;
+    pointer-events: none;
+    overflow: visible;
+}
+
+/* На компьютере гирлянда только по бокам от заголовка */
+
+.ornament-garland-left {
+    left: 10px;
+    width: calc((100% - min(680px, 60vw)) / 2 - 10px);
+}
+
+.ornament-garland-right {
+    right: 10px;
+    width: calc((100% - min(680px, 60vw)) / 2 - 10px);
+}
+
+
+/* Нить */
+
+.garland-wire {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 6px;
+    height: 18px;
+
+    border-top: 2px solid rgba(220, 191, 129, .78);
+    border-radius: 50%;
+
+    filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .35));
+}
+
+.ornament-garland-left .garland-wire {
+    transform: rotate(.7deg);
+}
+
+.ornament-garland-right .garland-wire {
+    transform: rotate(-.7deg);
+}
+
+
+/* Шар */
+
+.ornament {
+    --ball-size: 24px;
+
+    position: absolute;
+
+    left: var(--x);
+    top: calc(7px + var(--drop));
+
+    width: var(--ball-size);
+    height: var(--ball-size);
+
+    margin-left: calc(var(--ball-size) / -2);
+    padding: 0;
+
+    border: 1px solid rgba(255,255,255,.55);
+    border-radius: 50%;
+
+    cursor: pointer;
+    pointer-events: auto;
+
+    transform-origin: 50% calc(-1 * (var(--drop) + 10px));
+
+    box-shadow:
+        inset -6px -8px 10px rgba(0,0,0,.2),
+        inset 5px 5px 8px rgba(255,255,255,.32),
+        0 3px 8px rgba(0,0,0,.32);
+
+    transition: filter .35s ease;
+
+    will-change: transform;
+}
+
+
+/* Ниточка от гирлянды к шару */
+
+.ornament::before {
+    content: '';
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 100%;
+
+    width: 1px;
+    height: calc(var(--drop) + 9px);
+
+    background: rgba(224, 199, 144, .88);
+
+    transform: translateX(-50%);
+    transform-origin: bottom;
+}
+
+
+/* Верхушка шара */
+
+.ornament::after {
+    content: '';
+
+    position: absolute;
+
+    left: 50%;
+    top: -5px;
+
+    width: 10px;
+    height: 6px;
+
+    border-radius: 3px 3px 1px 1px;
+
+    background: linear-gradient(
+        90deg,
+        #8e6e32,
+        #e9cd85,
+        #9b7534
+    );
+
+    transform: translateX(-50%);
+
+    box-shadow:
+        0 -2px 0 rgba(245, 220, 158, .45);
+}
+
+
+/* ЦВЕТА */
+
+.ornament-red {
+    background:
+        radial-gradient(
+            circle at 35% 28%,
+            #ffb1a6 0 7%,
+            #c51f28 25%,
+            #7d0f18 72%,
+            #4f0810 100%
+        );
+}
+
+.ornament-gold {
+    background:
+        radial-gradient(
+            circle at 35% 28%,
+            #fff0b0 0 7%,
+            #d9ad4b 26%,
+            #9a6a20 72%,
+            #66400d 100%
+        );
+}
+
+.ornament-white {
+    background:
+        radial-gradient(
+            circle at 35% 28%,
+            #ffffff 0 9%,
+            #f1e7ce 30%,
+            #c8b58c 72%,
+            #8e7852 100%
+        );
+}
+
+
+.ornament-small {
+    --ball-size: 19px;
+}
+
+
+/* НАВЕДЕНИЕ */
+
+.ornament:hover,
+.ornament:focus-visible,
+.ornament.is-ringing {
+    filter:
+        brightness(1.13)
+        drop-shadow(
+            0 0 7px rgba(255, 227, 159, .68)
+        );
+
+    animation:
+        ornament-swing
+        1.55s
+        cubic-bezier(.22,.61,.36,1)
+        both;
+}
+
+
+.ornament:focus-visible {
+    outline: 2px solid #fff0b0;
+    outline-offset: 4px;
+}
+
+
+/* ПЛАВНОЕ ПОКАЧИВАНИЕ */
+
+@keyframes ornament-swing {
+
+    0% {
+        transform: rotate(0deg);
+    }
+
+    15% {
+        transform: rotate(8deg);
+    }
+
+    33% {
+        transform: rotate(-6deg);
+    }
+
+    50% {
+        transform: rotate(4.5deg);
+    }
+
+    66% {
+        transform: rotate(-3deg);
+    }
+
+    81% {
+        transform: rotate(1.6deg);
+    }
+
+    92% {
+        transform: rotate(-.7deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+
+/* Чтобы заголовок находился поверх остальных элементов */
+
+header {
+    position: relative;
+    z-index: 10;
+}
+
+
+/* НЕМНОГО УМЕНЬШАЕМ НА СРЕДНИХ ЭКРАНАХ */
+
+@media (max-width: 1100px) and (min-width: 901px) {
+
+    .ornament {
+        --ball-size: 21px;
+    }
+
+    .ornament-small {
+        --ball-size: 17px;
+    }
+}
+
+
+@media (max-width: 900px) and (min-width: 701px) {
+
+    .ornament-garland-left,
+    .ornament-garland-right {
+        width: calc((100% - 500px) / 2 - 6px);
+    }
+
+    .ornament {
+        --ball-size: 19px;
+    }
+
+    .ornament-small {
+        --ball-size: 15px;
+    }
+}
+
+
+/* ТЕЛЕФОН */
+
+@media (max-width: 700px) {
+
+    /* Две части превращаются в одну гирлянду над заголовком */
+
+    .ornament-garland {
+        top: 2px;
+        width: 50%;
+        height: 48px;
+    }
+
+    .ornament-garland-left {
+        left: 0;
+        right: auto;
+    }
+
+    .ornament-garland-right {
+        left: 50%;
+        right: auto;
+    }
+
+    .garland-wire {
+        top: 4px;
+        border-top-width: 1.5px;
+    }
+
+    .ornament-garland-left .garland-wire,
+    .ornament-garland-right .garland-wire {
+        transform: none;
+    }
+
+    .ornament {
+        --ball-size: 17px;
+
+        top: calc(5px + var(--drop));
+    }
+
+    .ornament-small {
+        --ball-size: 14px;
+    }
+
+    /* Место над заголовком для гирлянды */
+
+    header {
+        padding-top: 48px;
+    }
+
+    .ornament:hover,
+    .ornament:focus-visible,
+    .ornament.is-ringing {
+        animation-duration: 1.35s;
+    }
+}
+
+
+/* Если у пользователя отключены анимации */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ornament:hover,
+    .ornament:focus-visible,
+    .ornament.is-ringing {
+        animation: none;
+        transform: none;
     }
 }
