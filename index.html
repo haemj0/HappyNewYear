@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Новогодняя карта Гороховца</title>
+    <title>Новогодний фестиваль в Гороховце</title>
     <link rel="stylesheet" href="style.css?v=3">
     <script defer src="script.js"></script>
     <link rel="icon" href="assets\image-Photoroom.png" type="image/x-icon">
@@ -12,8 +12,37 @@
 </head>
 
 <body>
-    <header><span class="eyebrow"><b>Зимний путеводитель</b></span>
-        <h1>Новогодняя карта Гороховца</h1>
+
+    <div class="ornament-garland ornament-garland-left" aria-label="Интерактивная новогодняя гирлянда слева">
+    <div class="garland-wire" aria-hidden="true"></div>
+
+    <button class="ornament ornament-red ornament-small" type="button" data-tone="698.46" style="--x:4%;--drop:8px"></button>
+    <button class="ornament ornament-gold" type="button" data-tone="739.99" style="--x:15%;--drop:18px"></button>
+    <button class="ornament ornament-white ornament-small" type="button" data-tone="783.99" style="--x:27%;--drop:11px"></button>
+    <button class="ornament ornament-red" type="button" data-tone="830.61" style="--x:39%;--drop:22px"></button>
+    <button class="ornament ornament-gold ornament-small" type="button" data-tone="880.00" style="--x:50%;--drop:9px"></button>
+    <button class="ornament ornament-white" type="button" data-tone="932.33" style="--x:61%;--drop:20px"></button>
+    <button class="ornament ornament-red ornament-small" type="button" data-tone="987.77" style="--x:73%;--drop:12px"></button>
+    <button class="ornament ornament-gold" type="button" data-tone="1046.50" style="--x:85%;--drop:19px"></button>
+    <button class="ornament ornament-white ornament-small" type="button" data-tone="1174.66" style="--x:96%;--drop:8px"></button>
+</div>
+
+<div class="ornament-garland ornament-garland-right" aria-label="Интерактивная новогодняя гирлянда справа">
+    <div class="garland-wire" aria-hidden="true"></div>
+
+    <button class="ornament ornament-white ornament-small" type="button" data-tone="1174.66" style="--x:4%;--drop:8px"></button>
+    <button class="ornament ornament-red" type="button" data-tone="1046.50" style="--x:15%;--drop:19px"></button>
+    <button class="ornament ornament-gold ornament-small" type="button" data-tone="987.77" style="--x:27%;--drop:12px"></button>
+    <button class="ornament ornament-white" type="button" data-tone="932.33" style="--x:39%;--drop:20px"></button>
+    <button class="ornament ornament-red ornament-small" type="button" data-tone="880.00" style="--x:50%;--drop:9px"></button>
+    <button class="ornament ornament-gold" type="button" data-tone="830.61" style="--x:61%;--drop:22px"></button>
+    <button class="ornament ornament-white ornament-small" type="button" data-tone="783.99" style="--x:73%;--drop:11px"></button>
+    <button class="ornament ornament-red" type="button" data-tone="739.99" style="--x:85%;--drop:18px"></button>
+    <button class="ornament ornament-gold ornament-small" type="button" data-tone="698.46" style="--x:96%;--drop:8px"></button>
+</div>
+
+    <header>
+        <h1>Новогодний фестиваль в Гороховце</h1>
         <p>Нажмите на объект, чтобы узнать подробнее</p>
         <p class="mobile">Листайте карту вправо и влево ↔</p>
     </header>
@@ -38,6 +67,11 @@
     Страница ВКонтакте ↗
 </a>
     </aside><canvas id="snow" aria-hidden="true"></canvas>
+
+    <audio id="background-music" loop preload="auto">
+  <source src="assets/ng.mp3" type="audio/mpeg">
+</audio>
+
 </body>
 
 </html>
